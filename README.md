@@ -110,8 +110,6 @@ Vianočná úloha - zvonce
             Povoliť flick
         </button>
 
-        <p id="status">Vyber si tón.</p>
-
     </div>
 
     <script>
