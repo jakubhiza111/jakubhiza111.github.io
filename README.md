@@ -1,13 +1,10 @@
 Jakub Hiža
 Vianočná úloha - zvonce
 
-<!DOCTYPE html>
 <html lang="sk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Flick Tones</title>
 
     <style>
         * {
@@ -96,9 +93,6 @@ Vianočná úloha - zvonce
 <body>
 
     <div class="container">
-
-        <h2>Flick Tones</h2>
-        <p>Vyber tón a flickni mobilom.</p>
 
         <div class="grid">
             <button class="square" onclick="selectTone(261.63, this)">1</button>
