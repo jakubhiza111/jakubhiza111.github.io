@@ -96,9 +96,7 @@ p {
 
 <div class="container">
 
-    <h2>🎄 Vianočné zvončeky 🔔</h2>
-    <p>Vyber si zvonček alebo flickni mobilom.</p>
-
+    
     <div class="grid">
         <button class="square" onclick="selectTone(523.25, this)">1</button>
         <button class="square" onclick="selectTone(587.33, this)">2</button>
@@ -112,10 +110,7 @@ p {
     </div>
 
     <button id="permissionButton" onclick="enableMotion()">
-        🔔 Povoliť flick
     </button>
-
-    <p id="status">Vyber si vianočný zvonček.</p>
 
 </div>
 
